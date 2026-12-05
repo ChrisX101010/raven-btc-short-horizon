@@ -1,5 +1,5 @@
 # AI usage
 
-ChatGPT interpreted the brief, checked Binance's published endpoint routing, and drafted the collector and initial documentation. Verify the implementation in WSL and review the code before submitting it.
+ChatGPT helped interpret the brief, check endpoint routing, draft the Python collector and research code, troubleshoot the WSL commands, and summarize the model and quality reports. I ran the live capture and evaluation in WSL and kept the frozen protocol and holdout outputs in Git. The data and metrics came from the local run.
 
-The earlier AI summary omitted the four mandatory streams. The brief confirmed that both spot and perpetual require bookTicker and aggTrade, and the collector was configured for all four. Update this log with how you personally used and checked the assistance and an example of an AI suggestion you corrected.
+An early AI summary omitted the four required streams. I checked the brief and used bookTicker and aggTrade for both spot and perpetual BTCUSDT. A boundary check was also initially described as if it confirmed continuous coverage. The quality report exposed much lower coverage, and the submission records that limitation explicitly.
